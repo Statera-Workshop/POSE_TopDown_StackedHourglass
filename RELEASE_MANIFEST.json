@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "po_hourglass_model.pth",
+      "run": "po_hourglass",
+      "sha256": "e8c102773269a2f4cdb05a1015293eb80b8c0f956baefcf6c18abcdd3ac740d9",
+      "mb": 7.0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "model": "po_hourglass",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "PCK_0.1",
+  "value": 0.9993239641189575,
+  "baseline": 0.6125300526618958,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.8125
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-29 08:31:45",
+  "extra": {
+    "params": 1714330,
+    "data": "synthetic articulated figures",
+    "light_reimplementation": true,
+    "seed": 777,
+    "bs": 32,
+    "train_min": 2.7,
+    "pck_005": 0.9972957372665405,
+    "mean_pose_pck": 0.6125300526618958,
+    "peak_vram_gb": 0.45,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 54.4256297788769,
+  "last10_loss": 0.036687359877396374,
+  "steps": 8000,
+  "gpu_h": 0.045,
+  "end": "2026-12-29 08:34:28"
+}
