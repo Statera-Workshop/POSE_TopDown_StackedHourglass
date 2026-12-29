@@ -1,0 +1,32 @@
+{
+  "model": "po_hourglass_s780",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "PCK_0.1",
+  "value": 0.9993239641189575,
+  "baseline": 0.6123046875,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.8123
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 00:10:55",
+  "extra": {
+    "params": 1714330,
+    "data": "synthetic articulated figures",
+    "light_reimplementation": true,
+    "seed": 780,
+    "bs": 32,
+    "train_min": 2.7,
+    "pck_005": 0.9980469346046448,
+    "mean_pose_pck": 0.6123046875,
+    "peak_vram_gb": 0.45,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 36.73121590994298,
+  "last10_loss": 0.03347417013719678,
+  "steps": 8000,
+  "gpu_h": 0.045,
+  "end": "2026-12-30 00:13:37"
+}
